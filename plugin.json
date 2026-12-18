@@ -1,0 +1,17 @@
+{
+  "name": "dat-kpi-metric-tree-definitions",
+  "displayName": "Designing Unambiguous North-Star KPI Trees and Metric Dictionaries (Thiết kế cây chỉ số KPI North-Star và từ điển thước đo chuẩn hóa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-kpi-metric-tree-definitions",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Unambiguous North-Star KPI Trees and Metric Dictionaries | Thiết kế cây chỉ số KPI North-Star và từ điển thước đo chuẩn hóa - Xây dựng cây động lực KPI chặt chẽ về mặt toán",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-kpi-metric-tree-definitions (Thiết kế cây chỉ số KPI North-Star và từ điển thước đo chuẩn hóa) to my current task",
+    "Validate inputs and checklist for dat-kpi-metric-tree-definitions"
+  ]
+}
